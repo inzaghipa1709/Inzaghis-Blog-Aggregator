@@ -76,7 +76,7 @@ const categoryRules = [
   },
   {
     slug: "hobi-dan-keperawatan",
-    label: "Hobi dan Keperawatan",
+    label: "Hobi dan Perawatan",
     sources: ["legacy", "teknoblog"] as BlogSource[],
   },
   {
@@ -161,7 +161,7 @@ const categoryRules = [
   },
   {
     slug: "tutorial",
-    label: "Tutorial (Blogs)",
+    label: "Tutorial",
     sources: ["legacy", "teknoblog"] as BlogSource[],
   },
   {
@@ -234,10 +234,9 @@ const api = async (
   const url = `https://www.googleapis.com/blogger/v3${path}${path.includes("?") ? "&" : "?"}key=${key}`;
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      const response = await fetch(
-        url,
-        { next: { revalidate: revalidateSeconds ?? 28800 } },
-      );
+      const response = await fetch(url, {
+        next: { revalidate: revalidateSeconds ?? 28800 },
+      });
       if (response.ok) return response.json();
       const retryable = response.status === 429 || response.status >= 500;
       if (attempt < attempts && retryable) {

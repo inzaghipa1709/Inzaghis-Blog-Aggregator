@@ -178,7 +178,7 @@
 }
 
 .mobile-nav-link {
-  @apply rounded-lg px-3 py-2 transition-colors hover:bg-zinc-900;
+  @apply rounded-lg px-3 py-2 transition-colors;
 }
 
 .mobile-nav-link-active {
@@ -186,7 +186,7 @@
 }
 
 .mobile-nav-link-inactive {
-  @apply text-zinc-500 hover:text-zinc-800;
+  @apply text-zinc-500;
 }
 
 .mobile-blog-menu-wrapper {

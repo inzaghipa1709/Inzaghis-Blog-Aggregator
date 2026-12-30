@@ -1,14 +1,6 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  LinkIcon,
-  Mail,
-  StickyNote,
-  Tag,
-} from "lucide-react";
+import { ArrowRight, FileText, LinkIcon, StickyNote, Tag } from "lucide-react";
 import { getArticles } from "@/lib/blogger/service";
-import { article } from "framer-motion/m";
 import { formatDate } from "@/lib/utils";
 
 const categories = [
@@ -103,6 +95,14 @@ export async function Sidebar() {
           </Link>
         ))}
       </section>
+      <section className="paper rounded-2xl p-5">
+        <div className="flex items-center gap-2">
+          <FileText className="size-5" />
+          <h2 className="text-md font-bold tracking-wide">Pages</h2>
+        </div>
+        <br className="my-1 block border-zinc-200 dark:border-zinc-700" />
+      </section>
+
       <section className="rounded-2xl bg-gradient-to-br from-orange-500 to-orange-700 p-5 text-white shadow-lg shadow-orange-500/20">
         <div className="flex items-center gap-2">
           <LinkIcon className="size-5" />
@@ -111,12 +111,14 @@ export async function Sidebar() {
           </h2>
         </div>
         <p className="mt-2 text-xs leading-relaxed text-orange-100">
-          Untuk melihat Blog kami seperti Inzaghi&apos;s Blog Legacy, Teknoblog, dan
-          Miniblog dengan Platform Blogger (Blogspot), silakan klik pada Link
-          berikut ini.
+          Untuk melihat Blog kami seperti Inzaghi&apos;s Blog Legacy, Teknoblog,
+          dan Miniblog dengan Platform Blogger (Blogspot), silakan klik pada
+          Link berikut ini.
         </p>
         <br className="my-1 block border-zinc-200 dark:border-zinc-700" />
-        <label className="mt-3 text-sm font-bold">Inzaghi&apos;s Blog Legacy</label>
+        <label className="mt-3 text-sm font-bold">
+          Inzaghi&apos;s Blog Legacy
+        </label>
         <br className="my-1 block border-zinc-200 dark:border-zinc-700" />
         <Link
           href="https://inzaghiposuma.blogspot.com"

@@ -249,7 +249,11 @@ export function Header() {
             onClick={toggle}
             className="theme-toggle rounded-lg p-2 text-zinc-500 transition-all duration-200 hover:bg-zinc-100 hover:shadow-sm active:scale-95 dark:text-zinc-400 dark:hover:bg-zinc-800"
           >
-            {dark ? <Sun className="theme-toggle-icon size-4" /> : <Moon className="theme-toggle-icon size-4" />}
+            {dark ? (
+              <Sun className="theme-toggle-icon size-4" />
+            ) : (
+              <Moon className="theme-toggle-icon size-4" />
+            )}
           </button>
 
           {/* Our Blogs */}
@@ -304,7 +308,11 @@ export function Header() {
             }}
             className="mobile-menu-toggle rounded-lg p-2 text-zinc-500 transition-all duration-200 hover:bg-zinc-100 hover:shadow-sm active:scale-95 dark:hover:bg-zinc-800 md:hidden"
           >
-            {open ? <X className="mobile-menu-toggle-icon size-5" /> : <Menu className="mobile-menu-toggle-icon size-5" />}
+            {open ? (
+              <X className="mobile-menu-toggle-icon size-5" />
+            ) : (
+              <Menu className="mobile-menu-toggle-icon size-5" />
+            )}
           </button>
         </div>
       </div>
