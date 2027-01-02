@@ -20,7 +20,7 @@ export function Footer() {
           </section>
           <br />
           <span className="footer-copyright font-normal text-zinc-500">
-            &copy; 2026 Inzaghi&apos;s Blog., by InzaTech Poshaf Corp. All
+            &copy; 2027 Inzaghi&apos;s Blog., by InzaTech Poshaf Corp. All
             rights reserved.
           </span>
         </div>

@@ -101,6 +101,7 @@ export async function Sidebar() {
           <h2 className="text-md font-bold tracking-wide">Pages</h2>
         </div>
         <br className="my-1 block border-zinc-200 dark:border-zinc-700" />
+        <p className="text-xs leading-relaxed text-zinc-400">COMING SOON!</p>
       </section>
 
       <section className="rounded-2xl bg-gradient-to-br from-orange-500 to-orange-700 p-5 text-white shadow-lg shadow-orange-500/20">

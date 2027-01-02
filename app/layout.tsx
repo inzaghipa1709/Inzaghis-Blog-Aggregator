@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     images: ["/images/inzaghis-blog-aggregator.png"],
   },
   verification: {
-    google: "0U4PwP14dUkc0abyH0LHWr1H2_z0dlGpcR_tgM0K5ks",
+    google: "0U4PwP14dUkc0abyH0LHWr1H2_z0dlGpcR_tgM0K5ks", // Kode Verifikasi Google Search Console
   },
 };
 
